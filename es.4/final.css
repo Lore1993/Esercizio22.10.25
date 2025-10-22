@@ -1,0 +1,207 @@
+/* RESET BASE */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* SIDEBAR MOBILE */
+.bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: auto;               
+  min-width: 220px;         
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: blanchedalmond;
+  border-radius: 0 20px 20px 0;
+  padding-top: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* STRUTTURA INTERNA */
+.left, .center, .right {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* UL */
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;       
+  gap: 15px;
+  padding: 0;
+  margin: 10px 0;
+}
+
+/* LOGO */
+.bar img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* PULSANTI MOBILE - stessi per tutta la sidebar */
+button {
+  background-color: burlywood;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  font-size: 1.4rem;
+  width: 100%;           /* 🔹 prendono tutta la larghezza del loro ul */
+  box-sizing: border-box; 
+  white-space: nowrap;   /* 🔹 impedisce al testo di andare a capo */
+  overflow: hidden;      
+  text-overflow: ellipsis; /* 🔹 tronca il testo troppo lungo con "..." */
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: peru;
+  color: white;
+}
+
+/* VERSIONE DESKTOP */
+@media (min-width: 768px) {
+  .bar {
+    position: static;
+    flex-direction: row;           
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    height: auto;
+    border-radius: 40px;
+    margin: 20px auto;
+    padding: 10px 20px;
+  }
+
+  main {
+    margin-left: 0;                
+  }
+
+  .left, .center, .right {
+    width: 33%;
+    flex-direction: row;
+  }
+
+  ul {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .bar img {
+    width: 80px;
+    margin: 0;
+  }
+
+  /* PULSANTI DESKTOP - uniformi nella stessa sezione */
+  .left ul button,
+  .center ul button,
+  .right ul button {
+    flex: 1;
+    min-width: 100px;
+  }
+
+  button {
+    width: auto;
+    font-size: 1.4rem;
+  }
+}
+
+/* MAIN         */
+
+
+/* CARD CONTAINER */
+.cards {
+  display: flex;
+ flex-wrap:wrap ;
+  align-items: center;
+  justify-content: center;
+row-gap: 20px;  
+  column-gap: 10px; 
+}
+
+/* CARD */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: blanchedalmond;
+  border-radius: 15%;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+/* IMMAGINE */
+.card img {
+  display: block;
+  width: 100%;       /* si adatta alla card */
+  border-top-left-radius: 15%;
+  border-top-right-radius: 15%;
+}
+
+/* TESTI */
+.card h1, .card h2, .card p {
+  display: block;
+  text-align: center;
+  color: brown;
+  margin: 5px 0;
+}
+
+.card h2 {
+  font-weight: 500;
+}
+
+/* BOTTONE DELLA CARD */
+.card button {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: brown;
+  background-color: burlywood;
+  width: 100%;         /* 🔹 prende tutta la larghezza della card */
+  max-width: 200px;    /* opzionale, per non diventare troppo largo */
+  border-radius: 10%;
+  border: none;
+  padding: 10px 0;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card button:hover {
+  background-color: peru;
+  color: white;
+}
+
+/* BLOCK INFO */
+.card .block-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card .info-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
