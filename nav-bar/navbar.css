@@ -1,0 +1,56 @@
+
+main {display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh}
+.bar {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    background-color: blanchedalmond;
+    border-radius: 40px;
+    justify-content: center;
+    align-content: center;
+}
+.left{width: 33%;
+    display: flex;
+  justify-content: flex-start; /* allinea a sinistra */
+  align-items: center;
+color: brown;
+padding-left: 7%;
+
+}
+.center{width: 33%;
+      display: flex;
+    justify-content: center;  /* centra logo e bottone orizzontalmente */
+  align-items: center;
+}
+
+.right{width: 33%;
+      display: flex;
+  justify-content: flex-end; /* allinea a destra */
+  align-items: center;
+  padding-right: 7%;
+}
+
+.bar img {
+  width: 20%;     
+
+  height: auto;     
+}
+
+button{background-color: burlywood;
+border-radius: 8px;
+cursor: pointer;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+li {
+  display: flex;
+  align-items: center;
+}
